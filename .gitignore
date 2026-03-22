@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pt
+
+training/
+runs/
+output_videos/
+input_videos/
+models/
+
+.env
